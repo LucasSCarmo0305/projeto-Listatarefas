@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "extra": {
+      "eas": {
+        "projectId": "e097f2c3-cd45-4f44-ad21-cdff6c05e911"
+      }
+    },
+    "android": {
+      "package": "com.lucas12313.atividadelista"
+    }
+  }
+}
